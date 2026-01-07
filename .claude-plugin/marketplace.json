@@ -1,0 +1,16 @@
+{
+  "name": "android-dev",
+  "version": "1.0.0",
+  "description": "Comprehensive Android development assistant for Kotlin and Jetpack Compose. Covers XML-to-Compose migration, code review, testing, and architecture patterns.",
+  "author": "andy85048",
+  "repository": "https://github.com/andy85048/android-dev-skill",
+  "license": "MIT",
+  "plugins": [
+    {
+      "name": "android-dev",
+      "type": "skill",
+      "path": ".",
+      "main": "SKILL.md"
+    }
+  ]
+}
